@@ -1,0 +1,1020 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tirá — High Fidelity UI Mockup</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Nunito:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div style="text-align:center; margin-bottom:4px;">
+  <div style="display:flex; align-items:center; justify-content:center; gap:10px; margin-bottom:6px;">
+    <div style="font-family:'Playfair Display',serif; font-size:32px; font-weight:700; color:#7B2D00;">tirá</div>
+    <div style="font-size:13px; color:#9A7B5C; font-weight:600; max-width:220px; text-align:left; line-height:1.4;">High Fidelity UI Mockup<br><span style="font-size:11px;">Click pages below to preview</span></div>
+  </div>
+</div>
+
+<!-- Page navigation -->
+<div class="page-nav-wrap">
+  <div class="nav-label">Auth Flow</div>
+  <div class="nav-group">
+    <button class="page-btn active" onclick="showPage('start')">Start</button>
+    <button class="page-btn" onclick="showPage('signin')">Sign In</button>
+    <button class="page-btn" onclick="showPage('register')">Register</button>
+    <button class="page-btn" onclick="showPage('forgot')">Forgot Password</button>
+    <button class="page-btn" onclick="showPage('verify')">Email Verify</button>
+    <button class="page-btn" onclick="showPage('demo')">Demographics</button>
+  </div>
+  <div class="nav-label" style="margin-top:6px;">Main App</div>
+  <div class="nav-group">
+    <button class="page-btn" onclick="showPage('home')">Home</button>
+    <button class="page-btn" onclick="showPage('inventory')">Inventory</button>
+    <button class="page-btn" onclick="showPage('chatbot')">AI Chatbot</button>
+    <button class="page-btn" onclick="showPage('content')">Content Creation</button>
+    <button class="page-btn" onclick="showPage('recipe')">Create Recipe</button>
+    <button class="page-btn" onclick="showPage('reel')">Create Reel</button>
+    <button class="page-btn" onclick="showPage('profile')">Profile</button>
+  </div>
+  <div class="nav-label" style="margin-top:6px;">Settings</div>
+  <div class="nav-group">
+    <button class="page-btn" onclick="showPage('account')">Account Mgmt</button>
+    <button class="page-btn" onclick="showPage('subscription')">Subscription</button>
+    <button class="page-btn" onclick="showPage('earnings')">Earnings</button>
+  </div>
+</div>
+
+<!-- Phone frame -->
+<div class="phone-wrap">
+  <div class="phone-frame">
+    <!-- Status bar -->
+    <div class="status-bar">
+      <span>9:41</span>
+      <div class="status-right">
+        <svg width="16" height="12" viewBox="0 0 16 12"><rect x="0" y="3" width="3" height="9" rx="1" fill="#3D3D3D" opacity="0.4"/><rect x="4.5" y="2" width="3" height="10" rx="1" fill="#3D3D3D" opacity="0.6"/><rect x="9" y="0" width="3" height="12" rx="1" fill="#3D3D3D" opacity="0.8"/><rect x="13.5" y="0" width="2.5" height="12" rx="1" fill="#3D3D3D"/></svg>
+        <div class="battery"><div class="battery-fill"></div></div>
+      </div>
+    </div>
+
+    <!-- ===================== PAGE: START ===================== -->
+    <div class="page active" id="page-start">
+      <div style="flex:1; display:flex; flex-direction:column; align-items:center; justify-content:center; padding:40px 32px;">
+        <!-- Decorative food illustrations -->
+        <div style="position:relative; width:200px; height:200px; margin-bottom:32px;">
+          <div style="position:absolute; top:0; left:0; width:90px; height:90px; background:var(--cream); border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:36px; border:3px solid var(--beige-dark);">🍲</div>
+          <div style="position:absolute; top:10px; right:10px; width:80px; height:80px; background:#FFF5E6; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:32px; border:3px solid var(--cream);">🥘</div>
+          <div style="position:absolute; bottom:10px; left:20px; width:75px; height:75px; background:#FFF0D6; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:28px; border:3px solid var(--cream);">🍜</div>
+          <div style="position:absolute; bottom:0; right:0; width:85px; height:85px; background:var(--cream); border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:30px; border:3px solid var(--beige-dark);">🥗</div>
+        </div>
+
+        <!-- Logo -->
+        <div style="font-family:'Playfair Display',serif; font-size:52px; font-weight:700; color:var(--dark-brown); letter-spacing:-2px; line-height:1; margin-bottom:8px;">tirá</div>
+        <div style="font-size:14px; color:var(--text-muted); font-weight:600; margin-bottom:6px; font-style:italic; letter-spacing:0.5px;">leftover · reminder · magtira</div>
+
+        <div style="height:1px; width:60px; background:var(--cream); margin:16px 0;"></div>
+
+        <p style="font-size:15px; color:var(--charcoal); text-align:center; line-height:1.6; font-weight:500; margin-bottom:40px;">Turn your leftovers into<br>something<span style="color:var(--med-brown); font-weight:800;"> delicious.</span></p>
+
+        <div style="width:100%; display:flex; flex-direction:column; gap:12px;">
+          <button class="btn-primary" onclick="showPage('register')">Create Account</button>
+          <button class="btn-secondary" onclick="showPage('signin')">I already have an account</button>
+          <button class="btn-ghost" style="margin-top:4px;" onclick="showPage('demo')">Browse as Guest</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===================== PAGE: SIGN IN ===================== -->
+    <div class="page" id="page-signin">
+      <div class="scroll-content" style="padding-top:24px; padding-bottom:32px;">
+        <div style="font-family:'Playfair Display',serif; font-size:32px; font-weight:700; color:var(--dark-brown); margin-bottom:6px;">Welcome<br>back! <span style="font-size:28px;">👋</span></div>
+        <p style="font-size:14px; color:var(--text-muted); font-weight:500; margin-bottom:32px;">Sign in to your tirá account</p>
+
+        <div style="display:flex; flex-direction:column; gap:14px; margin-bottom:24px;">
+          <div>
+            <div class="input-label">Email</div>
+            <input class="input-field" type="email" placeholder="your@email.com">
+          </div>
+          <div>
+            <div class="input-label">Password</div>
+            <input class="input-field" type="password" placeholder="••••••••">
+          </div>
+          <div style="text-align:right;">
+            <button class="btn-ghost" style="font-size:13px;" onclick="showPage('forgot')">Forgot password?</button>
+          </div>
+        </div>
+
+        <button class="btn-primary" onclick="showPage('home')" style="margin-bottom:20px;">Sign In</button>
+
+        <div class="divider" style="margin-bottom:20px;">or continue with</div>
+
+        <div style="display:flex; gap:10px; margin-bottom:28px;">
+          <button class="social-btn">
+            <div class="social-icon" style="background:#EA4335;">G</div>
+            Google
+          </button>
+          <button class="social-btn">
+            <div class="social-icon" style="background:#1877F2;">f</div>
+            Facebook
+          </button>
+          <button class="social-btn">
+            <div class="social-icon" style="background:#000;">🍎</div>
+            Apple
+          </button>
+        </div>
+
+        <p style="text-align:center; font-size:14px; color:var(--text-muted);">Don't have an account? <button class="btn-ghost" style="font-size:14px;" onclick="showPage('register')">Sign up</button></p>
+      </div>
+    </div>
+
+    <!-- ===================== PAGE: REGISTER ===================== -->
+    <div class="page" id="page-register">
+      <div class="scroll-content" style="padding-top:24px; padding-bottom:32px;">
+        <div style="font-family:'Playfair Display',serif; font-size:32px; font-weight:700; color:var(--dark-brown); margin-bottom:6px;">Join tirá<span style="font-size:26px;"> 🍳</span></div>
+        <p style="font-size:14px; color:var(--text-muted); font-weight:500; margin-bottom:28px;">Create your free account today</p>
+
+        <div style="display:flex; flex-direction:column; gap:14px; margin-bottom:24px;">
+          <div>
+            <div class="input-label">Username</div>
+            <input class="input-field" type="text" placeholder="chefmaria">
+          </div>
+          <div>
+            <div class="input-label">Email</div>
+            <input class="input-field" type="email" placeholder="your@email.com">
+          </div>
+          <div>
+            <div class="input-label">Password</div>
+            <input class="input-field" type="password" placeholder="••••••••">
+          </div>
+          <div>
+            <div class="input-label">Confirm Password</div>
+            <input class="input-field" type="password" placeholder="••••••••">
+          </div>
+        </div>
+
+        <button class="btn-primary" onclick="showPage('verify')" style="margin-bottom:16px;">Create Account</button>
+
+        <div class="divider" style="margin-bottom:16px;">or sign up with</div>
+
+        <div style="display:flex; gap:10px; margin-bottom:24px;">
+          <button class="social-btn">
+            <div class="social-icon" style="background:#EA4335;">G</div>
+            Google
+          </button>
+          <button class="social-btn">
+            <div class="social-icon" style="background:#1877F2;">f</div>
+            Facebook
+          </button>
+          <button class="social-btn">
+            <div class="social-icon" style="background:#000;">🍎</div>
+            Apple
+          </button>
+        </div>
+
+        <p style="text-align:center; font-size:13px; color:var(--text-muted); line-height:1.5;">By creating an account, you agree to our<br><span style="color:var(--med-brown); font-weight:700;">Terms of Service</span> and <span style="color:var(--med-brown); font-weight:700;">Privacy Policy</span></p>
+        <p style="text-align:center; font-size:14px; color:var(--text-muted); margin-top:16px;">Already have an account? <button class="btn-ghost" style="font-size:14px;" onclick="showPage('signin')">Sign in</button></p>
+      </div>
+    </div>
+
+    <!-- ===================== PAGE: FORGOT PASSWORD ===================== -->
+    <div class="page" id="page-forgot">
+      <div style="padding:8px 24px 0;">
+        <button class="back-btn" onclick="showPage('signin')">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 12H5"/><path d="M12 5l-7 7 7 7"/></svg>
+          Back
+        </button>
+      </div>
+
+      <div class="scroll-content" style="padding-top:28px; padding-bottom:32px;">
+        <div style="width:64px; height:64px; background:var(--cream); border-radius:20px; display:flex; align-items:center; justify-content:center; font-size:28px; margin-bottom:20px;">🔐</div>
+
+        <div style="font-family:'Playfair Display',serif; font-size:28px; font-weight:700; color:var(--dark-brown); margin-bottom:6px;">Reset Password</div>
+        <p style="font-size:14px; color:var(--text-muted); font-weight:500; margin-bottom:32px;">Enter your email and we'll send you a one-time password to reset it.</p>
+
+        <div style="margin-bottom:20px;">
+          <div class="input-label">Email Address</div>
+          <input class="input-field" type="email" placeholder="your@email.com">
+        </div>
+
+        <button class="btn-primary" style="margin-bottom:28px;">Send Reset OTP</button>
+
+        <!-- OTP state (after send) -->
+        <div style="background:white; border-radius:16px; padding:20px; border:1px solid var(--cream);">
+          <p style="font-size:13px; color:var(--text-muted); text-align:center; margin-bottom:16px; font-weight:600;">Enter the 6-digit code sent to<br><span style="color:var(--charcoal);">m***a@email.com</span></p>
+          <div class="otp-wrap" style="margin-bottom:16px;">
+            <input class="otp-input" maxlength="1" value="4">
+            <input class="otp-input" maxlength="1" value="2">
+            <input class="otp-input" maxlength="1" value="">
+            <input class="otp-input" maxlength="1" value="">
+            <input class="otp-input" maxlength="1" value="">
+            <input class="otp-input" maxlength="1" value="">
+          </div>
+          <p style="text-align:center; font-size:13px; color:var(--text-muted);">Didn't receive? <button class="btn-ghost" style="font-size:13px;">Resend in 0:45</button></p>
+        </div>
+
+        <div style="margin-top:20px; display:flex; flex-direction:column; gap:12px;">
+          <div>
+            <div class="input-label">New Password</div>
+            <input class="input-field" type="password" placeholder="••••••••">
+          </div>
+          <div>
+            <div class="input-label">Confirm New Password</div>
+            <input class="input-field" type="password" placeholder="••••••••">
+          </div>
+        </div>
+
+        <button class="btn-primary" style="margin-top:20px;" onclick="showPage('signin')">Update Password</button>
+      </div>
+    </div>
+
+    <!-- ===================== PAGE: EMAIL VERIFY ===================== -->
+    <div class="page" id="page-verify">
+      <div style="padding:8px 24px 0;">
+        <button class="back-btn" onclick="showPage('register')">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 12H5"/><path d="M12 5l-7 7 7 7"/></svg>
+        </button>
+      </div>
+
+      <div style="flex:1; display:flex; flex-direction:column; align-items:center; justify-content:center; padding:0 32px; text-align:center;">
+        <div style="width:90px; height:90px; background:var(--cream); border-radius:30px; display:flex; align-items:center; justify-content:center; font-size:42px; margin-bottom:24px; border:3px solid var(--beige-dark);">📬</div>
+        <div style="font-family:'Playfair Display',serif; font-size:28px; font-weight:700; color:var(--dark-brown); margin-bottom:10px;">Check your<br>email!</div>
+        <p style="font-size:14px; color:var(--text-muted); font-weight:500; margin-bottom:36px; line-height:1.6;">We've sent a verification code to<br><strong style="color:var(--charcoal);">maria@email.com</strong></p>
+
+        <div class="otp-wrap" style="margin-bottom:28px;">
+          <input class="otp-input" maxlength="1" value="8">
+          <input class="otp-input" maxlength="1" value="3">
+          <input class="otp-input" maxlength="1" value="7">
+          <input class="otp-input" maxlength="1" value="">
+          <input class="otp-input" maxlength="1" value="">
+          <input class="otp-input" maxlength="1" value="">
+        </div>
+
+        <button class="btn-primary" onclick="showPage('demo')" style="margin-bottom:16px; width:100%;">Verify Email</button>
+        <p style="font-size:13px; color:var(--text-muted);">Didn't get it? <button class="btn-ghost" style="font-size:13px;">Resend code</button></p>
+      </div>
+    </div>
+
+    <!-- ===================== PAGE: DEMOGRAPHICS ===================== -->
+    <div class="page" id="page-demo">
+      <div class="scroll-content" style="padding-top:24px; padding-bottom:32px;">
+        <!-- Progress -->
+        <div style="margin-bottom:24px;">
+          <div style="display:flex; justify-content:space-between; margin-bottom:8px;">
+            <span style="font-size:12px; font-weight:700; color:var(--text-muted);">Step 1 of 3</span>
+            <span style="font-size:12px; font-weight:700; color:var(--med-brown);">Profile Setup</span>
+          </div>
+          <div class="progress-bar"><div class="progress-fill" style="width:33%"></div></div>
+        </div>
+
+        <div style="font-family:'Playfair Display',serif; font-size:26px; font-weight:700; color:var(--dark-brown); margin-bottom:6px;">Who are you<br>cooking for?</div>
+        <p style="font-size:14px; color:var(--text-muted); margin-bottom:24px; font-weight:500;">This helps us personalize your feed</p>
+
+        <div class="persona-card selected" onclick="this.classList.toggle('selected')">
+          <div class="persona-icon">👤</div>
+          <div class="persona-text">
+            <div class="persona-title">Regular User</div>
+            <div class="persona-desc">Home cook, anyone who loves food</div>
+          </div>
+          <div class="persona-radio"></div>
+        </div>
+
+        <div class="persona-card" onclick="this.classList.toggle('selected')">
+          <div class="persona-icon">🎓</div>
+          <div class="persona-text">
+            <div class="persona-title">Student</div>
+            <div class="persona-desc">Budget-friendly meals for dorm life</div>
+          </div>
+          <div class="persona-radio"></div>
+        </div>
+
+        <div class="persona-card" onclick="this.classList.toggle('selected')">
+          <div class="persona-icon">👨‍👩‍👧</div>
+          <div class="persona-text">
+            <div class="persona-title">Family</div>
+            <div class="persona-desc">Cooking for multiple family members</div>
+          </div>
+          <div class="persona-radio"></div>
+        </div>
+
+        <div class="persona-card" onclick="this.classList.toggle('selected')">
+          <div class="persona-icon">👨‍🍳</div>
+          <div class="persona-text">
+            <div class="persona-title">Chef / Contributor</div>
+            <div class="persona-desc">Share recipes and earn from your content</div>
+          </div>
+          <div class="persona-radio"></div>
+        </div>
+
+        <button class="btn-primary" onclick="showPage('home')" style="margin-top:12px;">Continue</button>
+      </div>
+    </div>
+
+    <!-- ===================== PAGE: HOME ===================== -->
+    <div class="page" id="page-home">
+      <div style="padding:12px 24px 10px; display:flex; justify-content:space-between; align-items:center;">
+        <div>
+          <div style="font-size:12px; color:var(--text-muted); font-weight:600;">Good morning ☀️</div>
+          <div style="font-family:'Playfair Display',serif; font-size:22px; font-weight:700; color:var(--dark-brown);">Maria Santos</div>
+        </div>
+        <div style="display:flex; gap:10px; align-items:center;">
+          <div style="width:36px; height:36px; background:var(--cream); border-radius:10px; display:flex; align-items:center; justify-content:center; cursor:pointer;">🔔</div>
+          <div class="avatar" style="width:40px; height:40px; font-size:16px;">🧑‍🍳</div>
+        </div>
+      </div>
+
+      <!-- Persona tabs -->
+      <div style="padding:0 24px; margin-bottom:16px;">
+        <div style="display:flex; gap:8px; overflow-x:auto; scrollbar-width:none; padding-bottom:4px;">
+          <div class="chip selected">For You</div>
+          <div class="chip">Filipino</div>
+          <div class="chip">Student</div>
+          <div class="chip">Family</div>
+          <div class="chip">Budget</div>
+          <div class="chip">Quick</div>
+        </div>
+      </div>
+
+      <!-- Featured -->
+      <div style="padding:0 24px; margin-bottom:16px;">
+        <div style="background:linear-gradient(135deg,#C4692A,#7B2D00); border-radius:20px; padding:20px; position:relative; overflow:hidden; height:140px; display:flex; flex-direction:column; justify-content:flex-end; cursor:pointer;">
+          <div style="font-size:48px; position:absolute; top:-10px; right:-10px; opacity:0.3; transform:rotate(15deg);">🍲</div>
+          <div style="font-size:48px; position:absolute; top:10px; right:40px; opacity:0.5;">🍲</div>
+          <div style="background:var(--golden); color:var(--dark-brown); font-size:10px; font-weight:800; padding:3px 10px; border-radius:8px; display:inline-block; width:fit-content; margin-bottom:6px;">FEATURED TODAY</div>
+          <div style="font-family:'Playfair Display',serif; font-size:18px; font-weight:700; color:white;">Sinigang na Baboy</div>
+          <div style="font-size:12px; color:rgba(255,255,255,0.7); margin-top:2px;">from leftover pork ribs · 45 mins</div>
+        </div>
+      </div>
+
+      <!-- Scroll content -->
+      <div class="scroll-content" style="padding-bottom:80px;">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
+          <div style="font-family:'Playfair Display',serif; font-size:18px; font-weight:600; color:var(--dark-brown);">Trending Recipes</div>
+          <button class="btn-ghost" style="font-size:13px;">See all</button>
+        </div>
+
+        <div class="recipe-card">
+          <div class="recipe-thumb">
+            🥘
+            <div class="badge">⭐ 4.9</div>
+          </div>
+          <div class="recipe-info">
+            <div class="recipe-title">Arroz Caldo with Leftover Chicken</div>
+            <div class="recipe-meta">
+              <span>⏱ 30 min</span>
+              <span>👤 4 servings</span>
+              <span>🟢 Easy</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="recipe-card">
+          <div class="recipe-thumb" style="background:linear-gradient(135deg,#F0D9B5,#E8C990);">
+            🍜
+            <div class="badge">🔥 Popular</div>
+          </div>
+          <div class="recipe-info">
+            <div class="recipe-title">Leftover Lechon Paksiw</div>
+            <div class="recipe-meta">
+              <span>⏱ 20 min</span>
+              <span>👤 3 servings</span>
+              <span>🟡 Medium</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Reels section -->
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px; margin-top:4px;">
+          <div style="font-family:'Playfair Display',serif; font-size:18px; font-weight:600; color:var(--dark-brown);">Food Reels</div>
+          <button class="btn-ghost" style="font-size:13px;">See all</button>
+        </div>
+
+        <div style="display:flex; gap:10px; overflow-x:auto; scrollbar-width:none; padding-bottom:4px;">
+          <div style="flex-shrink:0; width:120px; height:180px; background:linear-gradient(180deg,var(--cream),var(--beige-dark)); border-radius:16px; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:4px; cursor:pointer; position:relative; overflow:hidden;">
+            <div style="font-size:36px;">🥗</div>
+            <div style="font-size:10px; font-weight:700; color:var(--dark-brown); text-align:center; padding:0 8px;">Salad from Leftovers</div>
+            <div style="position:absolute; bottom:8px; left:8px; font-size:10px; color:var(--text-muted); font-weight:600;">👁 12.4k</div>
+          </div>
+          <div style="flex-shrink:0; width:120px; height:180px; background:linear-gradient(180deg,#FFE8D0,#F5D4B0); border-radius:16px; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:4px; cursor:pointer; position:relative; overflow:hidden;">
+            <div style="font-size:36px;">🍛</div>
+            <div style="font-size:10px; font-weight:700; color:var(--dark-brown); text-align:center; padding:0 8px;">Quick Curry</div>
+            <div style="position:absolute; bottom:8px; left:8px; font-size:10px; color:var(--text-muted); font-weight:600;">👁 8.1k</div>
+          </div>
+          <div style="flex-shrink:0; width:120px; height:180px; background:linear-gradient(180deg,#E8F0E0,#D0E0C0); border-radius:16px; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:4px; cursor:pointer; position:relative; overflow:hidden;">
+            <div style="font-size:36px;">🥬</div>
+            <div style="font-size:10px; font-weight:700; color:var(--dark-brown); text-align:center; padding:0 8px;">Green Veggie Bowl</div>
+            <div style="position:absolute; bottom:8px; left:8px; font-size:10px; color:var(--text-muted); font-weight:600;">👁 5.7k</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom nav -->
+      <div class="bottom-nav">
+        <div class="nav-item active" onclick="showPage('home')">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z" stroke="#C4692A" stroke-width="2"/><path d="M9 22V12h6v10" stroke="#C4692A" stroke-width="2"/></svg>
+          <span style="color:var(--med-brown);">Home</span>
+        </div>
+        <div class="nav-item" onclick="showPage('inventory')">
+          <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="2" stroke="#9A7B5C" stroke-width="2"/><path d="M3 9h18M9 21V9" stroke="#9A7B5C" stroke-width="2"/></svg>
+          <span>Pantry</span>
+        </div>
+        <div class="nav-plus" onclick="showPage('content')">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="white" stroke-width="2.5" stroke-linecap="round"/></svg>
+        </div>
+        <div class="nav-item" onclick="showPage('chatbot')">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z" stroke="#9A7B5C" stroke-width="2"/></svg>
+          <span>Chat</span>
+        </div>
+        <div class="nav-item" onclick="showPage('profile')">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2" stroke="#9A7B5C" stroke-width="2"/><circle cx="12" cy="7" r="4" stroke="#9A7B5C" stroke-width="2"/></svg>
+          <span>Profile</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===================== PAGE: INVENTORY ===================== -->
+    <div class="page" id="page-inventory">
+      <div style="padding:12px 24px 14px; display:flex; justify-content:space-between; align-items:center;">
+        <div>
+          <div style="font-family:'Playfair Display',serif; font-size:24px; font-weight:700; color:var(--dark-brown);">My Pantry</div>
+          <div style="font-size:13px; color:var(--text-muted); font-weight:500;">12 items available</div>
+        </div>
+        <div style="width:40px; height:40px; background:var(--med-brown); border-radius:12px; display:flex; align-items:center; justify-content:center; cursor:pointer;">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="white" stroke-width="2.5" stroke-linecap="round"/></svg>
+        </div>
+      </div>
+
+      <!-- AI suggestion banner -->
+      <div style="margin:0 24px 16px;">
+        <div style="background:linear-gradient(135deg,#7B2D00,#C4692A); border-radius:14px; padding:14px 16px; display:flex; align-items:center; gap:12px; cursor:pointer;" onclick="showPage('chatbot')">
+          <div style="font-size:22px;">🤖</div>
+          <div style="flex:1;">
+            <div style="font-size:13px; font-weight:800; color:white;">AI found 3 recipe ideas</div>
+            <div style="font-size:11px; color:rgba(255,255,255,0.7); margin-top:2px;">Using your current pantry items</div>
+          </div>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M9 18l6-6-6-6" stroke="white" stroke-width="2"/></svg>
+        </div>
+      </div>
+
+      <!-- Search -->
+      <div style="padding:0 24px; margin-bottom:12px; position:relative;">
+        <input class="input-field" type="text" placeholder="Search ingredients..." style="padding-left:42px;">
+        <div style="position:absolute; left:38px; top:50%; transform:translateY(-50%); font-size:16px;">🔍</div>
+      </div>
+
+      <div class="scroll-content" style="padding-bottom:80px;">
+        <!-- Category -->
+        <div style="font-size:12px; font-weight:700; color:var(--text-muted); letter-spacing:0.6px; text-transform:uppercase; margin-bottom:10px;">Proteins</div>
+        <div class="ingredient-chip">
+          <div class="ingredient-dot" style="background:#C4692A;"></div>
+          <div class="ingredient-name">Leftover Pork Ribs</div>
+          <div class="ingredient-qty">350g · exp 2d</div>
+        </div>
+        <div class="ingredient-chip">
+          <div class="ingredient-dot" style="background:#C4692A;"></div>
+          <div class="ingredient-name">Chicken Breast</div>
+          <div class="ingredient-qty">200g · exp 1d</div>
+        </div>
+
+        <div style="font-size:12px; font-weight:700; color:var(--text-muted); letter-spacing:0.6px; text-transform:uppercase; margin-bottom:10px; margin-top:14px;">Vegetables</div>
+        <div class="ingredient-chip">
+          <div class="ingredient-dot" style="background:var(--golden);"></div>
+          <div class="ingredient-name">Kangkong</div>
+          <div class="ingredient-qty">1 bunch · exp 3d</div>
+        </div>
+        <div class="ingredient-chip">
+          <div class="ingredient-dot" style="background:var(--golden);"></div>
+          <div class="ingredient-name">Gabi (Taro)</div>
+          <div class="ingredient-qty">4 pcs · exp 7d</div>
+        </div>
+        <div class="ingredient-chip">
+          <div class="ingredient-dot" style="background:var(--golden);"></div>
+          <div class="ingredient-name">Tomato</div>
+          <div class="ingredient-qty">3 pcs · exp 4d</div>
+        </div>
+
+        <div style="font-size:12px; font-weight:700; color:var(--text-muted); letter-spacing:0.6px; text-transform:uppercase; margin-bottom:10px; margin-top:14px;">Pantry Staples</div>
+        <div class="ingredient-chip">
+          <div class="ingredient-dot" style="background:var(--beige-dark);"></div>
+          <div class="ingredient-name">White Rice</div>
+          <div class="ingredient-qty">2 cups</div>
+        </div>
+        <div class="ingredient-chip">
+          <div class="ingredient-dot" style="background:var(--beige-dark);"></div>
+          <div class="ingredient-name">Soy Sauce</div>
+          <div class="ingredient-qty">½ bottle</div>
+        </div>
+
+        <!-- Generate button -->
+        <div style="margin-top:20px;">
+          <button class="btn-primary" onclick="showPage('chatbot')">🍽️  Generate Recipes from Pantry</button>
+        </div>
+      </div>
+
+      <div class="bottom-nav">
+        <div class="nav-item" onclick="showPage('home')"><svg viewBox="0 0 24 24" fill="none"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z" stroke="#9A7B5C" stroke-width="2"/><path d="M9 22V12h6v10" stroke="#9A7B5C" stroke-width="2"/></svg><span>Home</span></div>
+        <div class="nav-item active" onclick="showPage('inventory')"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="2" stroke="#C4692A" stroke-width="2"/><path d="M3 9h18M9 21V9" stroke="#C4692A" stroke-width="2"/></svg><span style="color:var(--med-brown);">Pantry</span></div>
+        <div class="nav-plus" onclick="showPage('content')"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="white" stroke-width="2.5" stroke-linecap="round"/></svg></div>
+        <div class="nav-item" onclick="showPage('chatbot')"><svg viewBox="0 0 24 24" fill="none"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z" stroke="#9A7B5C" stroke-width="2"/></svg><span>Chat</span></div>
+        <div class="nav-item" onclick="showPage('profile')"><svg viewBox="0 0 24 24" fill="none"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2" stroke="#9A7B5C" stroke-width="2"/><circle cx="12" cy="7" r="4" stroke="#9A7B5C" stroke-width="2"/></svg><span>Profile</span></div>
+      </div>
+    </div>
+
+    <!-- ===================== PAGE: AI CHATBOT ===================== -->
+    <div class="page" id="page-chatbot">
+      <div style="padding:12px 24px; display:flex; align-items:center; gap:12px; border-bottom:1px solid var(--cream); background:white;">
+        <button class="back-btn" onclick="showPage('home')"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 12H5"/><path d="M12 5l-7 7 7 7"/></svg></button>
+        <div style="width:40px; height:40px; background:linear-gradient(135deg,var(--med-brown),var(--dark-brown)); border-radius:12px; display:flex; align-items:center; justify-content:center; font-size:18px;">🤖</div>
+        <div>
+          <div style="font-weight:800; font-size:15px; color:var(--charcoal);">Tirá AI Assistant</div>
+          <div style="font-size:11px; color:#4CAF50; font-weight:700;">● Online</div>
+        </div>
+      </div>
+
+      <div style="flex:1; display:flex; flex-direction:column; overflow-y:auto; padding:20px 20px 0; gap:0; scrollbar-width:none;">
+        <!-- Bot message -->
+        <div style="display:flex; align-items:flex-end; gap:8px; margin-bottom:12px;">
+          <div style="width:28px; height:28px; background:var(--cream); border-radius:8px; display:flex; align-items:center; justify-content:center; font-size:12px; flex-shrink:0;">🤖</div>
+          <div class="bubble bot">
+            Kumusta! I'm your Tirá AI assistant. 🍳<br><br>
+            I see you have <strong>leftover pork ribs, kangkong, and gabi</strong> in your pantry. Want me to suggest some recipes?
+          </div>
+        </div>
+
+        <div class="bubble user">Yes! What can I make with those?</div>
+
+        <div style="display:flex; align-items:flex-end; gap:8px; margin-bottom:12px;">
+          <div style="width:28px; height:28px; background:var(--cream); border-radius:8px; display:flex; align-items:center; justify-content:center; font-size:12px; flex-shrink:0;">🤖</div>
+          <div class="bubble bot">
+            Here are 3 delicious options: <br><br>
+            🥘 <strong>Sinigang na Baboy</strong> — your pork ribs are perfect for this!<br>
+            🍲 <strong>Kare-Kare</strong> — use your gabi for an authentic touch<br>
+            🌿 <strong>Tinola</strong> — light and healthy with kangkong
+          </div>
+        </div>
+
+        <!-- Quick replies -->
+        <div style="display:flex; flex-wrap:wrap; gap:8px; margin-bottom:16px; justify-content:flex-end;">
+          <div class="chip" style="font-size:12px; padding:6px 12px;">Show Sinigang recipe</div>
+          <div class="chip" style="font-size:12px; padding:6px 12px;">Save all 3</div>
+          <div class="chip" style="font-size:12px; padding:6px 12px;">Something else</div>
+        </div>
+      </div>
+
+      <!-- Chat input -->
+      <div style="padding:12px 16px 20px; background:white; border-top:1px solid var(--cream);">
+        <div style="display:flex; gap:10px; align-items:center;">
+          <div style="flex:1; background:var(--bg); border:1.5px solid var(--cream); border-radius:24px; padding:12px 16px; font-size:14px; color:#C0A882; cursor:text;">Ask about your pantry...</div>
+          <div style="width:44px; height:44px; background:var(--med-brown); border-radius:50%; display:flex; align-items:center; justify-content:center; cursor:pointer; flex-shrink:0;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+        </div>
+        <div style="margin-top:10px; display:flex; gap:8px;">
+          <div class="chip" style="font-size:11px; padding:5px 10px;">🧊 Use Inventory</div>
+          <div class="chip" style="font-size:11px; padding:5px 10px;">📷 Photo search</div>
+          <div class="chip" style="font-size:11px; padding:5px 10px;">🎲 Surprise me</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===================== PAGE: CONTENT CREATION ===================== -->
+    <div class="page" id="page-content">
+      <div style="padding:8px 24px 0;">
+        <button class="back-btn" onclick="showPage('home')"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 12H5"/><path d="M12 5l-7 7 7 7"/></svg></button>
+      </div>
+
+      <div style="flex:1; display:flex; flex-direction:column; align-items:center; justify-content:center; padding:24px;">
+        <div style="font-family:'Playfair Display',serif; font-size:28px; font-weight:700; color:var(--dark-brown); text-align:center; margin-bottom:8px;">Create Content</div>
+        <p style="font-size:14px; color:var(--text-muted); text-align:center; font-weight:500; margin-bottom:40px;">What type of content do you<br>want to create today?</p>
+
+        <div style="width:100%; display:flex; flex-direction:column; gap:16px;">
+          <!-- Recipe option -->
+          <div style="background:white; border-radius:22px; padding:24px; border:2px solid var(--cream); cursor:pointer; display:flex; align-items:center; gap:16px; transition:all 0.2s;" onclick="showPage('recipe')">
+            <div style="width:64px; height:64px; background:linear-gradient(135deg,#FAEBD7,#F5D9B0); border-radius:18px; display:flex; align-items:center; justify-content:center; font-size:30px; flex-shrink:0;">📝</div>
+            <div>
+              <div style="font-family:'Playfair Display',serif; font-size:20px; font-weight:700; color:var(--dark-brown);">Recipe</div>
+              <div style="font-size:13px; color:var(--text-muted); font-weight:500; margin-top:4px;">Text-based, step-by-step recipe with ingredients and instructions</div>
+            </div>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" style="flex-shrink:0;"><path d="M9 18l6-6-6-6" stroke="#C4692A" stroke-width="2"/></svg>
+          </div>
+
+          <!-- Reel option -->
+          <div style="background:white; border-radius:22px; padding:24px; border:2px solid var(--cream); cursor:pointer; display:flex; align-items:center; gap:16px;" onclick="showPage('reel')">
+            <div style="width:64px; height:64px; background:linear-gradient(135deg,#FFE4CC,#FFCBA0); border-radius:18px; display:flex; align-items:center; justify-content:center; font-size:30px; flex-shrink:0;">🎬</div>
+            <div>
+              <div style="font-family:'Playfair Display',serif; font-size:20px; font-weight:700; color:var(--dark-brown);">Food Reel</div>
+              <div style="font-size:13px; color:var(--text-muted); font-weight:500; margin-top:4px;">Short video showing your cooking process and heritage</div>
+            </div>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" style="flex-shrink:0;"><path d="M9 18l6-6-6-6" stroke="#C4692A" stroke-width="2"/></svg>
+          </div>
+        </div>
+
+        <p style="font-size:12px; color:var(--text-muted); text-align:center; margin-top:28px; font-weight:600;">✨ All content is reviewed by AI for quality and skill-level categorization</p>
+      </div>
+    </div>
+
+    <!-- ===================== PAGE: CREATE RECIPE ===================== -->
+    <div class="page" id="page-recipe">
+      <div style="padding:8px 24px 10px; display:flex; align-items:center; justify-content:space-between;">
+        <button class="back-btn" onclick="showPage('content')"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 12H5"/><path d="M12 5l-7 7 7 7"/></svg></button>
+        <div style="font-family:'Playfair Display',serif; font-size:18px; font-weight:700; color:var(--dark-brown);">New Recipe</div>
+        <button class="btn-ghost" style="font-size:13px; color:var(--text-muted);">Draft</button>
+      </div>
+
+      <div class="scroll-content" style="padding-bottom:100px;">
+        <!-- Cover photo -->
+        <div style="width:100%; height:140px; background:var(--cream); border-radius:16px; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:8px; cursor:pointer; border:2px dashed var(--beige-dark); margin-bottom:20px;">
+          <div style="font-size:28px;">📷</div>
+          <div style="font-size:13px; font-weight:700; color:var(--text-muted);">Add Cover Photo</div>
+        </div>
+
+        <div style="display:flex; flex-direction:column; gap:14px; margin-bottom:20px;">
+          <div>
+            <div class="input-label">Recipe Name</div>
+            <input class="input-field" value="Sinigang na Baboy sa Sampalok">
+          </div>
+
+          <div style="display:flex; gap:10px;">
+            <div style="flex:1;">
+              <div class="input-label">Servings</div>
+              <input class="input-field" value="4" type="number">
+            </div>
+            <div style="flex:1;">
+              <div class="input-label">Cook Time</div>
+              <input class="input-field" value="45 mins">
+            </div>
+          </div>
+
+          <div>
+            <div class="input-label">Skill Level</div>
+            <div style="display:flex; gap:8px;">
+              <div class="chip selected">Easy</div>
+              <div class="chip">Medium</div>
+              <div class="chip">Advanced</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Ingredients -->
+        <div style="margin-bottom:18px;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+            <div style="font-family:'Playfair Display',serif; font-size:18px; font-weight:600; color:var(--dark-brown);">Ingredients</div>
+            <button class="btn-ghost" style="font-size:13px;">+ Add</button>
+          </div>
+          <div class="ingredient-chip"><div class="ingredient-dot"></div><div class="ingredient-name">Pork Ribs</div><div class="ingredient-qty">500g</div></div>
+          <div class="ingredient-chip"><div class="ingredient-dot"></div><div class="ingredient-name">Kangkong leaves</div><div class="ingredient-qty">1 bunch</div></div>
+          <div class="ingredient-chip"><div class="ingredient-dot"></div><div class="ingredient-name">Sampalok (tamarind)</div><div class="ingredient-qty">200g</div></div>
+          <div class="ingredient-chip"><div class="ingredient-dot"></div><div class="ingredient-name">Gabi (taro root)</div><div class="ingredient-qty">4 pcs</div></div>
+        </div>
+
+        <!-- Instructions -->
+        <div style="margin-bottom:18px;">
+          <div style="font-family:'Playfair Display',serif; font-size:18px; font-weight:600; color:var(--dark-brown); margin-bottom:10px;">Instructions</div>
+          <textarea class="input-field" rows="5" placeholder="Write step-by-step instructions...">1. Boil 2L of water in a large pot and add pork ribs. Skim foam.
+2. Add tamarind and boil until tender...
+3. Add gabi and cook until soft...</textarea>
+        </div>
+
+        <!-- Tags -->
+        <div style="margin-bottom:20px;">
+          <div class="input-label" style="margin-bottom:8px;">Tags</div>
+          <div style="display:flex; flex-wrap:wrap; gap:8px;">
+            <div class="chip selected">Filipino</div>
+            <div class="chip selected">Leftover</div>
+            <div class="chip">Soup</div>
+            <div class="chip">Pork</div>
+            <div class="chip">+ Add</div>
+          </div>
+        </div>
+
+        <div style="display:flex; flex-direction:column; gap:10px;">
+          <button class="btn-primary" onclick="showPage('home')">🌟 Publish to Community</button>
+          <button class="btn-secondary" onclick="showPage('home')">Save to My Collections</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===================== PAGE: CREATE REEL ===================== -->
+    <div class="page" id="page-reel">
+      <div style="padding:8px 24px 10px; display:flex; align-items:center; justify-content:space-between;">
+        <button class="back-btn" onclick="showPage('content')"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 12H5"/><path d="M12 5l-7 7 7 7"/></svg></button>
+        <div style="font-family:'Playfair Display',serif; font-size:18px; font-weight:700; color:var(--dark-brown);">New Reel</div>
+        <button class="btn-ghost" style="font-size:13px; color:var(--text-muted);">Drafts</button>
+      </div>
+
+      <div class="scroll-content" style="padding-bottom:32px;">
+        <!-- Camera/video area -->
+        <div style="width:100%; height:200px; background:#2A2A2A; border-radius:20px; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:12px; cursor:pointer; margin-bottom:20px; position:relative;">
+          <div style="font-size:36px; opacity:0.5;">🎥</div>
+          <div style="font-size:13px; font-weight:700; color:rgba(255,255,255,0.5);">Tap to record or upload</div>
+          <div style="position:absolute; bottom:12px; right:12px; display:flex; gap:8px;">
+            <div style="background:rgba(255,255,255,0.15); border-radius:8px; padding:6px 12px; font-size:11px; color:white; font-weight:700;">📷 Photo</div>
+            <div style="background:rgba(255,255,255,0.15); border-radius:8px; padding:6px 12px; font-size:11px; color:white; font-weight:700;">🎬 Video</div>
+          </div>
+        </div>
+
+        <!-- Caption -->
+        <div style="margin-bottom:16px;">
+          <div class="input-label">Caption</div>
+          <textarea class="input-field" rows="3" placeholder="Describe your dish...">Ginawa ko ito mula sa natirang baboy ni nanay 🍖✨ #tira #leftovers</textarea>
+        </div>
+
+        <!-- Heritage Tags -->
+        <div style="margin-bottom:16px;">
+          <div class="input-label" style="margin-bottom:8px;">Heritage Tags</div>
+          <div style="display:flex; flex-wrap:wrap; gap:8px;">
+            <div class="chip selected">Visayas</div>
+            <div class="chip selected">Traditional</div>
+            <div class="chip">Fusion</div>
+            <div class="chip">Modern Twist</div>
+          </div>
+        </div>
+
+        <!-- Background music -->
+        <div style="margin-bottom:20px;">
+          <div class="input-label">Background Music</div>
+          <div style="background:white; border:1.5px solid var(--cream); border-radius:12px; padding:12px 14px; display:flex; align-items:center; gap:10px; cursor:pointer;">
+            <div style="width:36px; height:36px; background:var(--cream); border-radius:8px; display:flex; align-items:center; justify-content:center; font-size:16px;">🎵</div>
+            <div style="flex:1;">
+              <div style="font-size:13px; font-weight:700; color:var(--charcoal);">Panahon — Ben&Ben</div>
+              <div style="font-size:11px; color:var(--text-muted);">2:15 preview</div>
+            </div>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M9 18l6-6-6-6" stroke="#9A7B5C" stroke-width="2"/></svg>
+          </div>
+        </div>
+
+        <div style="display:flex; flex-direction:column; gap:10px;">
+          <button class="btn-primary" onclick="showPage('home')">🚀 Publish to Reels</button>
+          <button class="btn-secondary" onclick="showPage('home')">Save to Drafts</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===================== PAGE: PROFILE ===================== -->
+    <div class="page" id="page-profile">
+      <div style="padding:14px 24px 0; display:flex; justify-content:space-between; align-items:center;">
+        <div style="font-family:'Playfair Display',serif; font-size:22px; font-weight:700; color:var(--dark-brown);">My Profile</div>
+        <button class="btn-ghost" onclick="showPage('account')">⚙️ Settings</button>
+      </div>
+
+      <div class="scroll-content" style="padding-top:20px; padding-bottom:80px;">
+        <!-- Profile card -->
+        <div style="display:flex; align-items:center; gap:16px; margin-bottom:20px;">
+          <div style="width:72px; height:72px; background:linear-gradient(135deg,var(--cream),var(--beige-dark)); border-radius:22px; display:flex; align-items:center; justify-content:center; font-size:32px; border:3px solid var(--med-brown);">🧑‍🍳</div>
+          <div>
+            <div style="font-family:'Playfair Display',serif; font-size:22px; font-weight:700; color:var(--charcoal);">Maria Santos</div>
+            <div style="font-size:13px; color:var(--text-muted); font-weight:600; margin-top:2px;">@mariasantos · Chef</div>
+            <div style="font-size:12px; color:var(--med-brown); font-weight:700; margin-top:4px;">🌶️ Filipino Cuisine Specialist</div>
+          </div>
+        </div>
+
+        <!-- Stats -->
+        <div style="display:flex; gap:10px; margin-bottom:24px;">
+          <div class="stat-chip">
+            <div class="stat-num">48</div>
+            <div class="stat-lab">Recipes</div>
+          </div>
+          <div class="stat-chip">
+            <div class="stat-num">12.4k</div>
+            <div class="stat-lab">Followers</div>
+          </div>
+          <div class="stat-chip">
+            <div class="stat-num">4.9★</div>
+            <div class="stat-lab">Rating</div>
+          </div>
+        </div>
+
+        <!-- Nav -->
+        <div style="display:flex; gap:0; background:var(--cream); border-radius:12px; padding:4px; margin-bottom:20px;">
+          <div style="flex:1; text-align:center; padding:9px; background:white; border-radius:10px; font-size:13px; font-weight:700; color:var(--med-brown); cursor:pointer;">Recipes</div>
+          <div style="flex:1; text-align:center; padding:9px; font-size:13px; font-weight:700; color:var(--text-muted); cursor:pointer;">Reels</div>
+          <div style="flex:1; text-align:center; padding:9px; font-size:13px; font-weight:700; color:var(--text-muted); cursor:pointer;">Saved</div>
+        </div>
+
+        <!-- Recipe grid -->
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px;">
+          <div style="background:var(--cream); border-radius:14px; height:120px; display:flex; align-items:center; justify-content:center; flex-direction:column; gap:4px; cursor:pointer;">
+            <div style="font-size:28px;">🍲</div>
+            <div style="font-size:11px; font-weight:700; color:var(--dark-brown); text-align:center; padding:0 8px;">Sinigang</div>
+          </div>
+          <div style="background:#FFF0DC; border-radius:14px; height:120px; display:flex; align-items:center; justify-content:center; flex-direction:column; gap:4px; cursor:pointer;">
+            <div style="font-size:28px;">🥘</div>
+            <div style="font-size:11px; font-weight:700; color:var(--dark-brown); text-align:center; padding:0 8px;">Kare-Kare</div>
+          </div>
+          <div style="background:#FFF5E0; border-radius:14px; height:120px; display:flex; align-items:center; justify-content:center; flex-direction:column; gap:4px; cursor:pointer;">
+            <div style="font-size:28px;">🍛</div>
+            <div style="font-size:11px; font-weight:700; color:var(--dark-brown); text-align:center; padding:0 8px;">Adobo</div>
+          </div>
+          <div style="background:#E8F0F0; border-radius:14px; height:120px; display:flex; align-items:center; justify-content:center; flex-direction:column; gap:4px; cursor:pointer;">
+            <div style="font-size:28px;">🥗</div>
+            <div style="font-size:11px; font-weight:700; color:var(--dark-brown); text-align:center; padding:0 8px;">Tinola</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="bottom-nav">
+        <div class="nav-item" onclick="showPage('home')"><svg viewBox="0 0 24 24" fill="none"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z" stroke="#9A7B5C" stroke-width="2"/><path d="M9 22V12h6v10" stroke="#9A7B5C" stroke-width="2"/></svg><span>Home</span></div>
+        <div class="nav-item" onclick="showPage('inventory')"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="2" stroke="#9A7B5C" stroke-width="2"/><path d="M3 9h18M9 21V9" stroke="#9A7B5C" stroke-width="2"/></svg><span>Pantry</span></div>
+        <div class="nav-plus" onclick="showPage('content')"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="white" stroke-width="2.5" stroke-linecap="round"/></svg></div>
+        <div class="nav-item" onclick="showPage('chatbot')"><svg viewBox="0 0 24 24" fill="none"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z" stroke="#9A7B5C" stroke-width="2"/></svg><span>Chat</span></div>
+        <div class="nav-item active" onclick="showPage('profile')"><svg viewBox="0 0 24 24" fill="none"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2" stroke="#C4692A" stroke-width="2"/><circle cx="12" cy="7" r="4" stroke="#C4692A" stroke-width="2"/></svg><span style="color:var(--med-brown);">Profile</span></div>
+      </div>
+    </div>
+
+    <!-- ===================== PAGE: ACCOUNT MANAGEMENT ===================== -->
+    <div class="page" id="page-account">
+      <div style="padding:12px 24px; display:flex; align-items:center; gap:12px; border-bottom:1px solid var(--cream);">
+        <button class="back-btn" onclick="showPage('profile')"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 12H5"/><path d="M12 5l-7 7 7 7"/></svg></button>
+        <div style="font-family:'Playfair Display',serif; font-size:20px; font-weight:700; color:var(--dark-brown);">Settings</div>
+      </div>
+
+      <!-- User identity -->
+      <div style="padding:20px 24px 16px; display:flex; align-items:center; gap:14px; background:white; border-bottom:1px solid var(--cream);">
+        <div style="width:56px; height:56px; background:var(--cream); border-radius:16px; display:flex; align-items:center; justify-content:center; font-size:24px; border:2px solid var(--med-brown);">🧑‍🍳</div>
+        <div>
+          <div style="font-weight:800; font-size:16px; color:var(--charcoal);">Maria Santos</div>
+          <div style="font-size:13px; color:var(--text-muted); margin-top:2px;">maria@email.com</div>
+          <div style="font-size:11px; background:var(--golden); color:var(--dark-brown); padding:2px 10px; border-radius:8px; display:inline-block; margin-top:4px; font-weight:800;">Chef Plan ✨</div>
+        </div>
+      </div>
+
+      <div class="scroll-content" style="padding-top:10px; padding-bottom:32px;">
+        <div class="settings-item">
+          <div class="settings-icon">👤</div>
+          <div class="settings-text"><div class="settings-name">Edit Profile & Persona</div><div class="settings-desc">Name, bio, dietary preferences</div></div>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M9 18l6-6-6-6" stroke="#C0A882" stroke-width="2"/></svg>
+        </div>
+        <div class="settings-item">
+          <div class="settings-icon">🔔</div>
+          <div class="settings-text"><div class="settings-name">Notifications</div><div class="settings-desc">Alerts, digests, reminders</div></div>
+          <div class="toggle on"><div class="toggle-thumb"></div></div>
+        </div>
+        <div class="settings-item">
+          <div class="settings-icon">🔒</div>
+          <div class="settings-text"><div class="settings-name">Privacy & Distribution</div><div class="settings-desc">Who can see your content</div></div>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M9 18l6-6-6-6" stroke="#C0A882" stroke-width="2"/></svg>
+        </div>
+        <div class="settings-item" onclick="showPage('subscription')">
+          <div class="settings-icon">💳</div>
+          <div class="settings-text"><div class="settings-name">Subscriptions</div><div class="settings-desc">Plans, billing, upgrades</div></div>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M9 18l6-6-6-6" stroke="#C0A882" stroke-width="2"/></svg>
+        </div>
+        <div class="settings-item" onclick="showPage('earnings')">
+          <div class="settings-icon">💰</div>
+          <div class="settings-text"><div class="settings-name">Bids / Earnings</div><div class="settings-desc">Revenue, payouts, analytics</div></div>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M9 18l6-6-6-6" stroke="#C0A882" stroke-width="2"/></svg>
+        </div>
+        <div class="settings-item">
+          <div class="settings-icon">📦</div>
+          <div class="settings-text"><div class="settings-name">Payment Methods</div><div class="settings-desc">Linked cards, digital wallets</div></div>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M9 18l6-6-6-6" stroke="#C0A882" stroke-width="2"/></svg>
+        </div>
+        <div class="settings-item">
+          <div class="settings-icon">📋</div>
+          <div class="settings-text"><div class="settings-name">Billing History</div><div class="settings-desc">Past transactions & receipts</div></div>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M9 18l6-6-6-6" stroke="#C0A882" stroke-width="2"/></svg>
+        </div>
+        <div class="settings-item">
+          <div class="settings-icon">⭐</div>
+          <div class="settings-text"><div class="settings-name">Rate Tirá</div><div class="settings-desc">Leave us a review</div></div>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M9 18l6-6-6-6" stroke="#C0A882" stroke-width="2"/></svg>
+        </div>
+
+        <div style="margin-top:20px; padding-top:16px; border-top:1px solid var(--cream);">
+          <button style="width:100%; padding:14px; background:#FFF0F0; color:#C0392B; border:none; border-radius:12px; font-family:'Nunito',sans-serif; font-size:15px; font-weight:700; cursor:pointer;" onclick="showPage('start')">Sign Out</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===================== PAGE: SUBSCRIPTION ===================== -->
+    <div class="page" id="page-subscription">
+      <div style="padding:12px 24px; display:flex; align-items:center; gap:12px; border-bottom:1px solid var(--cream);">
+        <button class="back-btn" onclick="showPage('account')"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 12H5"/><path d="M12 5l-7 7 7 7"/></svg></button>
+        <div style="font-family:'Playfair Display',serif; font-size:20px; font-weight:700; color:var(--dark-brown);">Subscription</div>
+      </div>
+
+      <div class="scroll-content" style="padding-top:20px; padding-bottom:32px;">
+        <div style="font-size:14px; color:var(--text-muted); font-weight:500; margin-bottom:20px; line-height:1.5;">Choose a plan that fits your cooking journey ✨</div>
+
+        <!-- Current plan badge -->
+        <div style="background:linear-gradient(135deg,var(--golden),#F0B020); border-radius:14px; padding:14px 18px; margin-bottom:20px; display:flex; align-items:center; gap:12px;">
+          <div style="font-size:22px;">⭐</div>
+          <div>
+            <div style="font-size:12px; font-weight:700; color:var(--dark-brown); opacity:0.7;">Current Plan</div>
+            <div style="font-size:16px; font-weight:800; color:var(--dark-brown);">Basic Plan — Free</div>
+          </div>
+        </div>
+
+        <!-- Plans -->
+        <div class="sub-card" style="background:var(--bg); border-color:var(--cream);">
+          <div style="font-size:13px; font-weight:700; color:var(--text-muted); margin-bottom:4px;">BASIC</div>
+          <div style="font-family:'Playfair Display',serif; font-size:26px; font-weight:700; color:var(--charcoal);">Free <span style="font-size:14px; font-weight:500; color:var(--text-muted);">/ forever</span></div>
+          <div style="margin-top:10px; display:flex; flex-direction:column; gap:6px;">
+            <div style="font-size:13px; color:var(--text-muted);">✅ Browse community recipes</div>
+            <div style="font-size:13px; color:var(--text-muted);">✅ Limited AI suggestions (5/day)</div>
+            <div style="font-size:13px; color:#CCC;">❌ Ad-supported</div>
+          </div>
+        </div>
+
+        <div class="sub-card popular" style="background:white;">
+          <div style="font-size:13px; font-weight:700; color:var(--med-brown); margin-bottom:4px;">STUDENT / FAMILY</div>
+          <div style="font-family:'Playfair Display',serif; font-size:26px; font-weight:700; color:var(--dark-brown);">₱79 <span style="font-size:14px; font-weight:500; color:var(--text-muted);">/ month</span></div>
+          <div style="margin-top:10px; display:flex; flex-direction:column; gap:6px;">
+            <div style="font-size:13px; color:var(--charcoal);">✅ Unlimited AI suggestions</div>
+            <div style="font-size:13px; color:var(--charcoal);">✅ Pantry management</div>
+            <div style="font-size:13px; color:var(--charcoal);">✅ Ad-free experience</div>
+            <div style="font-size:13px; color:var(--charcoal);">✅ Meal planning calendar</div>
+          </div>
+          <button class="btn-primary" style="margin-top:16px;">Upgrade Now</button>
+        </div>
+
+        <div class="sub-card" style="background:linear-gradient(135deg,#7B2D00,#C4692A); border:none;">
+          <div style="font-size:13px; font-weight:700; color:rgba(255,255,255,0.6); margin-bottom:4px;">CHEF / CONTRIBUTOR</div>
+          <div style="font-family:'Playfair Display',serif; font-size:26px; font-weight:700; color:white;">₱199 <span style="font-size:14px; font-weight:400; color:rgba(255,255,255,0.6);">/ month</span></div>
+          <div style="margin-top:10px; display:flex; flex-direction:column; gap:6px;">
+            <div style="font-size:13px; color:rgba(255,255,255,0.85);">✅ Everything in Family</div>
+            <div style="font-size:13px; color:rgba(255,255,255,0.85);">✅ Publish & earn from recipes</div>
+            <div style="font-size:13px; color:rgba(255,255,255,0.85);">✅ Analytics dashboard</div>
+            <div style="font-size:13px; color:rgba(255,255,255,0.85);">✅ Priority AI support</div>
+          </div>
+          <button style="width:100%; padding:14px; background:var(--golden); color:var(--dark-brown); border:none; border-radius:12px; font-family:'Nunito',sans-serif; font-size:15px; font-weight:800; cursor:pointer; margin-top:16px;">Go Pro →</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===================== PAGE: EARNINGS ===================== -->
+    <div class="page" id="page-earnings">
+      <div style="padding:12px 24px; display:flex; align-items:center; gap:12px; border-bottom:1px solid var(--cream);">
+        <button class="back-btn" onclick="showPage('profile')"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 12H5"/><path d="M12 5l-7 7 7 7"/></svg></button>
+        <div style="font-family:'Playfair Display',serif; font-size:20px; font-weight:700; color:var(--dark-brown);">My Earnings</div>
+      </div>
+
+      <div class="scroll-content" style="padding-top:20px; padding-bottom:32px;">
+        <!-- Balance card -->
+        <div style="background:linear-gradient(135deg,#7B2D00,#C4692A); border-radius:22px; padding:28px 24px; margin-bottom:20px; position:relative; overflow:hidden;">
+          <div style="font-size:100px; position:absolute; right:-20px; top:-20px; opacity:0.08;">₱</div>
+          <div style="font-size:13px; color:rgba(255,255,255,0.7); font-weight:600; margin-bottom:6px;">Total Balance</div>
+          <div style="font-family:'Playfair Display',serif; font-size:42px; font-weight:700; color:white; margin-bottom:4px;">₱4,820</div>
+          <div style="font-size:13px; color:rgba(255,255,255,0.6);">+₱320 this month · ↑ 12%</div>
+          <button style="margin-top:20px; background:var(--golden); color:var(--dark-brown); border:none; padding:12px 28px; border-radius:12px; font-family:'Nunito',sans-serif; font-weight:800; font-size:14px; cursor:pointer;">Withdraw Funds →</button>
+        </div>
+
+        <!-- Popularity Metrics -->
+        <div style="font-family:'Playfair Display',serif; font-size:18px; font-weight:600; color:var(--dark-brown); margin-bottom:14px;">Popularity Metrics</div>
+
+        <div style="display:flex; gap:10px; margin-bottom:20px;">
+          <div class="stat-chip">
+            <div class="stat-num">12.4k</div>
+            <div class="stat-lab">Views</div>
+          </div>
+          <div class="stat-chip">
+            <div class="stat-num">4.9★</div>
+            <div class="stat-lab">Rating</div>
+          </div>
+          <div class="stat-chip">
+            <div class="stat-num">847</div>
+            <div class="stat-lab">Saves</div>
+          </div>
+        </div>
+
+        <!-- Monthly chart -->
+        <div style="font-family:'Playfair Display',serif; font-size:18px; font-weight:600; color:var(--dark-brown); margin-bottom:14px;">Monthly Earnings (₱)</div>
+        <div style="background:white; border-radius:16px; padding:20px; border:1px solid var(--cream); margin-bottom:20px;">
+          <div class="bar-chart">
+            <div class="bar-wrap"><div class="bar" style="height:40px;"></div><div class="bar-label">Jan</div></div>
+            <div class="bar-wrap"><div class="bar" style="height:55px;"></div><div class="bar-label">Feb</div></div>
+            <div class="bar-wrap"><div class="bar" style="height:35px;"></div><div class="bar-label">Mar</div></div>
+            <div class="bar-wrap"><div class="bar fill" style="height:65px;"></div><div class="bar-label">Apr</div></div>
+            <div class="bar-wrap"><div class="bar" style="height:50px;"></div><div class="bar-label">May</div></div>
+            <div class="bar-wrap"><div class="bar fill" style="height:75px;"></div><div class="bar-label">Jun</div></div>
+            <div class="bar-wrap"><div class="bar fill" style="height:80px;"></div><div class="bar-label">Jul</div></div>
+          </div>
+        </div>
+
+        <!-- Transaction history -->
+        <div style="font-family:'Playfair Display',serif; font-size:18px; font-weight:600; color:var(--dark-brown); margin-bottom:12px;">Recent Payouts</div>
+        <div class="card" style="margin-bottom:10px; display:flex; justify-content:space-between; align-items:center;">
+          <div>
+            <div style="font-weight:700; font-size:14px; color:var(--charcoal);">July 2025</div>
+            <div style="font-size:12px; color:var(--text-muted);">BDO Transfer · July 31</div>
+          </div>
+          <div style="font-weight:800; color:#27AE60; font-size:15px;">+₱800</div>
+        </div>
+        <div class="card" style="display:flex; justify-content:space-between; align-items:center;">
+          <div>
+            <div style="font-weight:700; font-size:14px; color:var(--charcoal);">June 2025</div>
+            <div style="font-size:12px; color:var(--text-muted);">GCash · June 30</div>
+          </div>
+          <div style="font-weight:800; color:#27AE60; font-size:15px;">+₱650</div>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- end phone frame -->
+</div><!-- end phone wrap -->
+
+<div style="text-align:center; font-size:12px; color:#9A7B5C; font-weight:600; padding-bottom:20px;">tirá · High Fidelity UI Mockup · All 16 Pages</div>
+
+<script src="script.js"></script>
+</body>
+</html>
