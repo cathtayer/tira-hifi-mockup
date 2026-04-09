@@ -9,7 +9,7 @@ function showPage(id) {
     start:'Start', signin:'Sign In', register:'Register', forgot:'Forgot Password',
     verify:'Email Verify', demo:'Demographics', home:'Home', inventory:'Inventory',
     chatbot:'AI Chatbot', content:'Content Creation', recipe:'Create Recipe',
-    reel:'Create Reel', profile:'Profile', account:'Account Mgmt',
+    reel:'Create Reel', profile:'Profile', account:'Account Management',
     subscription:'Subscription', earnings:'Earnings'
   };
   
